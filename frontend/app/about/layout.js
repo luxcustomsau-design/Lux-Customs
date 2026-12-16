@@ -1,6 +1,8 @@
 export const metadata = {
-  title: "About Us | Lux Customs – Springvale Tinting & Detailing",
-  description: "Discover the story behind Lux Customs. A dedicated tinting and detailing studio in Springvale where craftsmanship outranks volume.",
+  title: "About Our Springvale Tinting & Detailing Studio",
+  description:
+    "Meet the team behind Lux Customs, a dedicated car tinting and detailing studio in Springvale, Victoria, focused on meticulous craftsmanship.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutLayout({ children }) {

@@ -1,6 +1,8 @@
 export const metadata = {
-  title: "Privacy Policy | Lux Customs Melbourne",
-  description: "Read the Privacy Policy for Lux Customs to understand how we collect, use, and safeguard your personal data.",
+  title: "Privacy Policy",
+  description:
+    "Learn how Lux Customs collects, uses and protects personal information submitted through our website and service enquiries.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyLayout({ children }) {

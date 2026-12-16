@@ -14,10 +14,38 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Lux Customs | Professional window tinting and paint protection",
-  description: "Professional car window tinting and paint protection in Hoppers Crossing, Melbourne.",
+  metadataBase: new URL("https://luxcustoms.au"),
+  title: {
+    default: "Car Window Tinting & Vehicle Protection in Springvale, Melbourne",
+    template: "%s | Lux Customs",
+  },
+  description:
+    "Expert car window tinting, paint protection film, ceramic coating and detailing from Lux Customs in Springvale, serving South East Melbourne.",
+  alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_AU",
+    siteName: "Lux Customs",
+    title: "Car Window Tinting & Vehicle Protection in Springvale, Melbourne",
+    description:
+      "Expert car window tinting, paint protection film, ceramic coating and detailing from Lux Customs in Springvale, serving South East Melbourne.",
+    url: "https://luxcustoms.au",
+    images: [{ url: "/Requirements/newLogo.png", alt: "Lux Customs" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Car Window Tinting & Vehicle Protection in Springvale, Melbourne",
+    description:
+      "Expert car window tinting, paint protection film, ceramic coating and detailing from Lux Customs in Springvale, serving South East Melbourne.",
+    images: ["/Requirements/newLogo.png"],
+  },
   icons: {
-    icon: '/Requirements/logo.png',
+    icon: "/Requirements/logo.png",
   },
 };
 
