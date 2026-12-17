@@ -1,6 +1,8 @@
 export const metadata = {
-  title: "Project Gallery | Lux Customs Melbourne",
-  description: "Explore our portfolio of high-end vehicle modifications, custom vinyl wraps, paint protection film (PPF), and professional window tinting completed at our Melbourne studio.",
+  title: "Window Tinting & Vehicle Protection Gallery",
+  description:
+    "Browse Lux Customs projects in Melbourne, including professional car window tinting, paint protection film, ceramic coating and vehicle detailing.",
+  alternates: { canonical: "/gallery" },
 };
 
 export default function GalleryLayout({ children }) {

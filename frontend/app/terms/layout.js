@@ -1,6 +1,8 @@
 export const metadata = {
-  title: "Terms of Service | Lux Customs Melbourne",
-  description: "Review the Terms and Conditions for Lux Customs detailing our services, user agreements, and business policies in Melbourne.",
+  title: "Terms of Service",
+  description:
+    "Review the terms and conditions that apply to Lux Customs services, bookings, quotations and website use in Melbourne.",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsLayout({ children }) {

@@ -1,34 +1,11 @@
+const siteUrl = 'https://luxcustoms.au'
+
 export default function sitemap() {
   return [
-    {
-      url: 'https://luxcustoms.au',
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1,
-    },
-    {
-      url: 'https://luxcustoms.au/services',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://luxcustoms.au/about',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: 'https://luxcustoms.au/gallery',
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: 'https://luxcustoms.au/contact',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
+    { url: siteUrl, changeFrequency: 'weekly', priority: 1 },
+    { url: `${siteUrl}/services`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${siteUrl}/about`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${siteUrl}/gallery`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${siteUrl}/contact`, changeFrequency: 'monthly', priority: 0.8 },
   ]
 }

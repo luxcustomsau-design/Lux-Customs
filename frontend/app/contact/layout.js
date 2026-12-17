@@ -1,6 +1,8 @@
 export const metadata = {
-  title: "Contact Us | Lux Customs Melbourne",
-  description: "Get in touch with Lux Customs in Springvale, Melbourne for professional vehicle styling, window tinting, vinyl wraps, and PPF quotes.",
+  title: "Contact Lux Customs in Springvale",
+  description:
+    "Contact Lux Customs in Springvale, Melbourne to request a quote for window tinting, paint protection film, vehicle styling or detailing.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactLayout({ children }) {
